@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { getPostBySlug, loadPostComponent } from './index';
+import { MissivePhotosContext } from '../components/MissiveGallery';
+import MissivePhoto from '../components/MissivePhoto';
 
 // Component to display a single missive/post based on the URL slug
 function Missive() {
@@ -48,7 +50,13 @@ function Missive() {
   // If no post is found, show a not found message
   if (!post) return <div>Missive not found</div>;
 
-  const { title, date } = post.metadata;
+  const { title, date, image, imageAlt, imageFraming } = post.metadata;
+
+  const photos = (post.metadata.photos || [])
+    .filter(Boolean)
+    .map((photo, index) => typeof photo === 'string'
+      ? { src: photo, alt: `${title} — photo ${index + 1}` }
+      : { ...photo, alt: photo.alt || `${title} — photo ${index + 1}` });
 
   return (
     <div className="missive">
@@ -63,12 +71,15 @@ function Missive() {
             <h1>{title}</h1>
           </div>
         </div>
-        {/* Display the post image */}
         <div className="missive-tile-image">
-            <img src={post.metadata.image} alt={title} />
+          <MissivePhoto src={image} alt={imageAlt || title} framing={imageFraming} />
         </div>
         {/* Render the post content (MDX or JSX) */}
+        <div className="missive-body">
+        <MissivePhotosContext.Provider key={slug} value={photos}>
         {loadError ? <p>Unable to load this missive right now.</p> : PostComponent ? <PostComponent /> : <p>Loading missive...</p>}
+        </MissivePhotosContext.Provider>
+        </div>
       </div>
     </div>
   );

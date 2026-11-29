@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import ReactPaginate from 'react-paginate';
 import { posts } from '../posts/index';
+import MissivePhoto from './MissivePhoto';
 
 // Component to display a paginated list of missives/posts
 function Writings() {
@@ -36,7 +37,8 @@ function Writings() {
         {/* Render each post as a link to its detail page */}
         {currentPosts.map((post) => (
           <Link to={`/posts/${post.slug}?page=${currentPage}`} key={post.slug} className="missive-list-tile">
-            <img src={post.metadata.image} alt={post.metadata.title} />
+            <MissivePhoto src={post.metadata.image} alt={post.metadata.imageAlt || post.metadata.title}
+              framing={post.metadata.imageFraming} />
             <div className="missive-list-content">
               <h3>{post.metadata.title}</h3>
               <p>{post.metadata.date}</p>

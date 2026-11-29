@@ -19,6 +19,7 @@ Options:
   --title "Title"     Override the title used in index.jsx
   --slug some-slug    Override the slug suffix or full dated slug
   --image /path.svg   Set the missive list image path
+  --photo /path.jpg   Add an additional gallery photo (repeat in order)
   --preview           Write the converted MDX to /tmp without changing the repo
   --confirm           Show the preview, then ask before writing to the repo
   --dry-run           Show what would be written without changing files
@@ -37,6 +38,7 @@ function parseArgs(argv) {
   const options = {
     date: today(),
     image: DEFAULT_IMAGE,
+    photos: [],
     dryRun: false,
   };
   const positionals = [];
@@ -55,6 +57,11 @@ function parseArgs(argv) {
       index += 1;
     } else if (arg === '--image') {
       options.image = argv[index + 1];
+      index += 1;
+    } else if (arg === '--photo') {
+      const photo = argv[index + 1];
+      if (!photo || photo.startsWith('--')) throw new Error('--photo requires an image path');
+      options.photos.push(photo);
       index += 1;
     } else if (arg === '--preview') {
       options.preview = true;
@@ -837,6 +844,7 @@ function insertPostIntoIndex(indexSource, post) {
     `      title: '${escapeSingleQuotes(post.title)}',`,
       `      date: formatDate('${post.date}'),`,
     `      image: '${escapeSingleQuotes(post.image)}',`,
+    ...(post.photos?.length ? [`      photos: ${JSON.stringify(post.photos)},`] : []),
     '    },',
     '  },',
   ].join('\n');
@@ -1114,6 +1122,7 @@ async function main() {
       stem,
       title: siteTitle,
       image: options.image,
+      photos: options.photos,
     });
 
     if (options.preview || options.confirm) {

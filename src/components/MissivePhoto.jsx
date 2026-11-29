@@ -1,0 +1,19 @@
+import React from 'react';
+
+export default function MissivePhoto({ src, alt, framing, className, loading }) {
+  if (!framing) {
+    return <img src={src} alt={alt} className={className} loading={loading} />;
+  }
+
+  const { aspectRatio, origin, position = 'center', rotation = 0, scale = 1 } = framing;
+  return (
+    <div className="missive-photo-frame" style={{ aspectRatio }}>
+      <img src={src} alt={alt} className={className} loading={loading}
+        style={{
+          objectPosition: position,
+          transform: `rotate(${rotation}deg) scale(${scale})`,
+          transformOrigin: origin,
+        }} />
+    </div>
+  );
+}

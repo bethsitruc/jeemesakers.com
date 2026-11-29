@@ -13,6 +13,36 @@ const formatDate = (dateString) => {
 // Metadata for missive routes and the missive index.
 export const posts = [
   {
+    slug: '2026-11-25-the-brandenburg-gate-then-and-now',
+    modulePath: './2026-11-25-the-brandenburg-gate-then-and-now.mdx',
+    metadata: {
+      title: 'The Brandenburg Gate: Then and Now',
+      date: formatDate('2026-11-25'),
+      image: '/images/missives/brandenburg-gate-3191.jpg',
+      imageAlt: 'The Brandenburg Gate beyond a street lined with parked rental bikes and scooters.',
+      imageFraming: { position: '50% 13%', origin: '30% 15%', scale: 1.24 },
+      photos: [
+        { src: '/images/missives/brandenburg-gate-3044.jpg', alt: 'A historical photo of guards and barbed wire in front of the Brandenburg Gate.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/brandenburg-gate-3110.jpg', alt: 'A visitor in a blue jacket stands in front of the Brandenburg Gate at sunset.', framing: { aspectRatio: '3 / 4', rotation: -3, scale: 1.07 } },
+        { src: '/images/missives/brandenburg-gate-3114.jpg', alt: 'A visitor in a gray shirt stands in front of the Brandenburg Gate at sunset.', framing: { aspectRatio: '3 / 4', rotation: 2, scale: 1.05 } },
+        { src: '/images/missives/brandenburg-gate-3144.jpg', alt: 'A bronze statue of a kneeling soldier holding a helmet.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/brandenburg-gate-3184.jpg', alt: 'Ornate street sign reading Platz des 18. März.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/brandenburg-gate-3108.jpg', alt: 'The Brandenburg Gate and its Quadriga at sunset, with visitors in the plaza.', framing: { aspectRatio: '3 / 4', rotation: -6, scale: 1.14 } },
+      ],
+    },
+  },
+  {
+    slug: '2026-11-09-from-berlin-to-prague-and-back-again',
+    modulePath: './2026-11-09-from-berlin-to-prague-and-back-again.mdx',
+    metadata: {
+      title: 'From Berlin to Prague and Back Again',
+      date: formatDate('2026-11-09'),
+      image: '/images/missives/berlin-to-prague.jpg',
+      imageFraming: {},
+      imageAlt: 'Four travelers standing together outside a historic stone doorway during a trip through Germany and the Czech Republic.',
+    },
+  },
+  {
     slug: '2026-09-07-from-kudzu-covered-coal-mines-to-leo-buscaglia',
     modulePath: './2026-09-07-from-kudzu-covered-coal-mines-to-leo-buscaglia.mdx',
     metadata: {
