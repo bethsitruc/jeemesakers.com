@@ -25,7 +25,7 @@ export const posts = [
         { src: '/images/missives/brandenburg-gate-3044.jpg', alt: 'A historical photo of guards and barbed wire in front of the Brandenburg Gate.', framing: { aspectRatio: '3 / 4' } },
         { src: '/images/missives/brandenburg-gate-3110.jpg', alt: 'A visitor in a blue jacket stands in front of the Brandenburg Gate at sunset.', framing: { aspectRatio: '3 / 4', rotation: -3, scale: 1.07 } },
         { src: '/images/missives/brandenburg-gate-3114.jpg', alt: 'A visitor in a gray shirt stands in front of the Brandenburg Gate at sunset.', framing: { aspectRatio: '3 / 4', rotation: 2, scale: 1.05 } },
-        { src: '/images/missives/brandenburg-gate-3144.jpg', alt: 'A bronze statue of a kneeling soldier holding a helmet.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/brandenburg-gate-festival-of-lights.png', alt: 'A crowd watches colorful projections light up the Brandenburg Gate at dusk.', framing: { aspectRatio: '3 / 4', position: '63% center' } },
         { src: '/images/missives/brandenburg-gate-3184.jpg', alt: 'Ornate street sign reading Platz des 18. März.', framing: { aspectRatio: '3 / 4' } },
         { src: '/images/missives/brandenburg-gate-3108.jpg', alt: 'The Brandenburg Gate and its Quadriga at sunset, with visitors in the plaza.', framing: { aspectRatio: '3 / 4', rotation: -6, scale: 1.14 } },
       ],
