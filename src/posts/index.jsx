@@ -27,7 +27,6 @@ export const posts = [
         { src: '/images/missives/berlin-checkpoint-sign.jpg', alt: 'A sign marking the exit from the American sector at Checkpoint Charlie.', framing: { aspectRatio: '3 / 4', fit: 'cover' } },
         { src: '/images/missives/berlin-checkpoint-charlie.jpg', alt: 'The Checkpoint Charlie guardhouse behind a sandbag display.', framing: { aspectRatio: '3 / 4', fit: 'cover' } },
         { src: '/images/missives/berlin-balloon.jpg', alt: 'A tethered hot-air balloon above the Berlin Wall memorial.', framing: { aspectRatio: '3 / 4', fit: 'cover' } },
-        { src: '/images/missives/berlin-wall-view.jpg', alt: 'A close view along the Berlin Wall through a narrow opening.', framing: { aspectRatio: '3 / 4', fit: 'cover' } },
       ],
     },
   },
