@@ -13,6 +13,25 @@ const formatDate = (dateString) => {
 // Metadata for missive routes and the missive index.
 export const posts = [
   {
+    slug: '2026-11-30-the-wall-built-to-keep-people-in',
+    modulePath: './2026-11-30-the-wall-built-to-keep-people-in.mdx',
+    metadata: {
+      title: 'The Wall Built to Keep People In',
+      date: formatDate('2026-11-30'),
+      image: '/images/missives/berlin-cover.jpg',
+      imageAlt: 'A painted mural on the Berlin Wall with BERLIN in large white letters.',
+      imageFraming: { aspectRatio: '4 / 3' },
+      photos: [
+        { src: '/images/missives/berlin-wall-dusk.jpg', alt: 'A long remaining section of the Berlin Wall beneath a sunset sky.', framing: { aspectRatio: '4 / 3' } },
+        { src: '/images/missives/berlin-plaque.jpg', alt: 'A ground plaque marking the Berliner Mauer from 1961 to 1989.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/berlin-checkpoint-sign.jpg', alt: 'A sign marking the exit from the American sector at Checkpoint Charlie.', framing: { aspectRatio: '3 / 4' } },
+        { src: '/images/missives/berlin-checkpoint-charlie.jpg', alt: 'The Checkpoint Charlie guardhouse behind a sandbag display.', framing: { aspectRatio: '4 / 3' } },
+        { src: '/images/missives/berlin-balloon.jpg', alt: 'A tethered hot-air balloon above the Berlin Wall memorial.', framing: { aspectRatio: '4 / 3' } },
+        { src: '/images/missives/berlin-wall-view.jpg', alt: 'A close view along the Berlin Wall through a narrow opening.', framing: { aspectRatio: '4 / 3' } },
+      ],
+    },
+  },
+  {
     slug: '2026-11-25-the-brandenburg-gate-then-and-now',
     modulePath: './2026-11-25-the-brandenburg-gate-then-and-now.mdx',
     metadata: {
