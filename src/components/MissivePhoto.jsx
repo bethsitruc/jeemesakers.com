@@ -5,12 +5,13 @@ export default function MissivePhoto({ src, alt, framing, className, loading }) 
     return <img src={src} alt={alt} className={className} loading={loading} />;
   }
 
-  const { aspectRatio, origin, position = 'center', rotation = 0, scale = 1 } = framing;
+  const { aspectRatio, fit = 'cover', origin, position = 'center', rotation = 0, scale = 1 } = framing;
   return (
     <div className="missive-photo-frame" style={{ aspectRatio }}>
       <img src={src} alt={alt} className={className} loading={loading}
         style={{
           objectPosition: position,
+          objectFit: fit,
           transform: `rotate(${rotation}deg) scale(${scale})`,
           transformOrigin: origin,
         }} />
