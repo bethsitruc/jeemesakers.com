@@ -25,6 +25,18 @@ export const posts = [
     },
   },
   {
+
+    slug: '2026-11-30-ampelmaennchen',
+    modulePath: './2026-11-30-ampelmaennchen.mdx',
+    metadata: {
+      title: 'Ampelmännchen',
+      date: formatDate('2026-11-30'),
+      image: '/images/missives/ampelmannchen-cover.jpg',
+      imageAlt: 'The green walking Ampelmännchen illuminated on a Berlin pedestrian signal.',
+      imageFraming: { aspectRatio: '4 / 3', fit: 'cover' },
+    },
+  },
+  {
     slug: '2026-11-30-the-wall-built-to-keep-people-in',
     modulePath: './2026-11-30-the-wall-built-to-keep-people-in.mdx',
     metadata: {
