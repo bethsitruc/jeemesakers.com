@@ -25,7 +25,9 @@ No license is granted for copying, modifying, distributing, or using this code, 
 ## Missive photo galleries
 
 The hero image stays above the opening epigraph and remains the Missives listing
-thumbnail. Only additional photos appear in a gallery below the epigraph, on the right with
+thumbnail by default. Set `thumbnailImage` to use a separate list crop. See the
+[cover photo instructions](CONTRIBUTING.md#preparing-the-cover-photo) for both placements.
+Only additional photos appear in a gallery below the epigraph, on the right with
 article text flowing to the left. On small screens, photos sit above the text.
 Multiple photos show a count, circular side arrows, and a swipeable row of image
 cards with a glimpse of the next photo.
