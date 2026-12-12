@@ -13,6 +13,18 @@ const formatDate = (dateString) => {
 // Metadata for missive routes and the missive index.
 export const posts = [
   {
+    slug: '2026-12-08-the-june-1953-uprising',
+    modulePath: './2026-12-08-the-june-1953-uprising.mdx',
+    metadata: {
+      title: 'The June 1953 Uprising',
+      date: formatDate('2026-12-08'),
+      image: '/images/missives/the-june-1953-uprising.jpg',
+      thumbnailImage: '/images/missives/the-june-1953-uprising-thumbnail.jpg',
+      imageAlt: 'A historical photograph of two men facing a tank on a Berlin street.',
+      imageFraming: { aspectRatio: '4 / 3' },
+    },
+  },
+  {
     slug: '2026-11-30-the-wall-built-to-keep-people-in',
     modulePath: './2026-11-30-the-wall-built-to-keep-people-in.mdx',
     metadata: {
