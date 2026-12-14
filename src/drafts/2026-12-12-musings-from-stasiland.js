@@ -6,7 +6,12 @@ export const photosMetadata = {
     {
       src: '/images/missives/stasiland-museum.jpg',
       alt: 'Front view of the Stasi Museum, with rows of windows above the entrance.',
-      caption: 'The Stasi Museum at the former Stasi headquarters in Berlin.',
+      framing: { aspectRatio: '4 / 3' },
+    },
+    {
+      src: '/images/missives/stasiland-compound.jpg',
+      alt: 'Wide view of the courtyard and buildings at the former Stasi headquarters.',
+      framing: { aspectRatio: '4 / 3' },
     },
   ],
 };
