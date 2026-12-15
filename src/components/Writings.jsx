@@ -37,7 +37,7 @@ function Writings() {
         {/* Render each post as a link to its detail page */}
         {currentPosts.map((post) => (
           <Link to={`/posts/${post.slug}?page=${currentPage}`} key={post.slug} className="missive-list-tile">
-            <MissivePhoto src={post.metadata.image} alt={post.metadata.imageAlt || post.metadata.title}
+            <MissivePhoto src={post.metadata.thumbnailImage || post.metadata.image} alt={post.metadata.imageAlt || post.metadata.title}
               framing={post.metadata.imageFraming} />
             <div className="missive-list-content">
               <h3>{post.metadata.title}</h3>

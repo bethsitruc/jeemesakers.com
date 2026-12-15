@@ -46,6 +46,23 @@ Helpful options:
 - `--confirm` shows the same preview, then asks before writing files.
 - `--dry-run` previews the import without writing files.
 
+### Preparing the cover photo
+
+Crop new missive photos to a 4:3 landscape frame and check both placements in the local preview.
+
+| Placement | Display width | Suggested export | Metadata |
+| --- | --- | --- | --- |
+| Individual missive cover | Up to 500 px | 1200 × 900 px | `image` |
+| Missives list thumbnail | Up to 300 px on desktop and 250 px on mobile | 600 × 450 px | `thumbnailImage` |
+
+Keep the main subject visible in both crops. Use a tighter thumbnail crop if details
+are hard to see at list size. Save web-ready images in `public/images/missives/`.
+Pass the cover to the importer with `--image`, then set
+`imageFraming: { aspectRatio: '4 / 3' }` and add the thumbnail path to the
+post metadata in `src/posts/index.jsx`. When the thumbnail path is omitted,
+the list uses the cover image. Preview the individual article and the Missives
+list at desktop and phone widths before posting.
+
 ## Development
 
 Authorized collaborators can use:
