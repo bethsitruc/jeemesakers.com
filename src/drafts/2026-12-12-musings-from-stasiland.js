@@ -1,7 +1,7 @@
 export const photosMetadata = {
-  image: '/images/missives/stasiland-emblem.jpg',
-  imageAlt: 'The Stasi sword-and-shield emblem on display at the Stasi Museum.',
-  imageFraming: { aspectRatio: '4 / 3' },
+  image: '/images/missives/stasiland-early-emblem.svg',
+  imageAlt: 'Early emblem of East Germany’s Ministry for State Security, the Stasi.',
+  imageFraming: { aspectRatio: '4 / 3', fit: 'contain' },
   photos: [
     {
       src: '/images/missives/stasiland-museum.jpg',
